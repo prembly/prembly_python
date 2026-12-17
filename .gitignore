@@ -2,7 +2,6 @@
 __pycache__/
 *.py[cod]
 *$py.class
-.env
 # C extensions
 *.so
 
@@ -102,7 +101,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -127,3 +125,5 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+config.bat
+node_modules
