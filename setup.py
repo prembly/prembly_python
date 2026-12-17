@@ -3,8 +3,6 @@ from codecs import open
 import os
 
 
-import utils.transport
-import utils.session
 here = os.path.abspath(os.path.dirname(__file__))
 
 os.chdir(here)
